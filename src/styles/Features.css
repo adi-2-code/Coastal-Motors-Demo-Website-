@@ -1,0 +1,38 @@
+/* Container for the whole page */
+.features-page-wrapper {
+    width: 100%;
+}
+
+/* Shared structural layout for every car section */
+.features-section {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 80vh; /* Changed from 100vh so sections stack gracefully */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+}
+
+/* Text box design overlay */
+.features-content {
+    max-width: 800px;
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 30px;
+    border-radius: 8px;
+    color: #ffffff; 
+}
+
+/* Assign unique background images to each car section */
+.corvette-bg {
+    background-image: url('../assets/ftre.jpg'); 
+}
+
+.landmaster-bg {
+    background-image: url('../assets/lmst.jpg'); /* Put your image file name here */
+}
+
+.rx7-bg {
+    background-image: url('../assets/rx.jpg'); /* Put your image file name here */
+}

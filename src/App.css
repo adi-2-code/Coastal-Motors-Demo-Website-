@@ -1,0 +1,140 @@
+/* Reset body height defaults */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+/* The main structural container */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Forces container to take full screen height */
+}
+
+/* Header/Navbar styles */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #05a7d0;
+  /* Applies Impact font to everything inside the nav */
+  font-family: 'Impact', 'Arial Black', sans-serif; 
+}
+
+/* Forces navigation links to explicitly inherit the Impact font */
+nav a {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 1px; /* Optional: adds space since Impact is a compact font */
+}
+
+/* Dynamic content area expands to push footer down */
+.main-content {
+  flex: 1; /* Takes up all available vertical space */
+}
+
+/* Footer layout */
+footer {
+  background-color: #263238;
+  color: #ffffff;
+  padding: 3rem 2rem;
+  margin-top: auto;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  /* Removed invalid negative height property */
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+img {
+  height: 150px;
+  width: 150px;
+
+}
+
+button {
+ background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+  
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  
+  /* Typography */
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+  
+  /* Aesthetics */
+  border: 0.1 px transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  
+  /* Performance Optimization */
+  will-change: transform, box-shadow;
+  transition: 
+    background-color 0.2s ease,
+    transform 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.2s ease;
+  
+}
+.btn-glass:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh; /* Ensures it spans the full viewport height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-section img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Fits the space perfectly without distortion */
+  z-index: -1; /* Pushes the image behind the text and buttons */
+}
+
+.hero-section h1 {
+  color: rgb(0, 0, 0);
+}
+
+.hero-section p {
+  color: rgb(13, 76, 249);
+}

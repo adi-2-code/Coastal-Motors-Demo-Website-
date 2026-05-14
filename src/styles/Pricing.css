@@ -1,0 +1,71 @@
+.pricing-section {
+  background-image: url('../assets/fsx.jpg'); /* Replace with your image name */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.pricing-container {
+  max-width: 1100px;
+  width: 100%;
+}
+
+.section-title {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+}
+
+.pricing-grid {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.price-card {
+  background-color: rgba(0, 0, 0, 0.8);
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 30px;
+  width: 280px;
+  color: #ffffff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.active-card {
+  border-color: #05a7d0;
+  transform: scale(1.05);
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 15px 0;
+  color: #05a7d0;
+}
+
+.price span {
+  font-size: 1rem;
+  color: #aaa;
+}
+
+.price-btn {
+  background-color: #05a7d0;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-weight: bold;
+}

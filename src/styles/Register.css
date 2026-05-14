@@ -1,0 +1,20 @@
+.error-page-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh; /* Forces container to span full browser height */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000; /* Dark safety fallback while loading */
+}
+
+.error-page-container img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Keeps image proportions scaling cleanly */
+  z-index: 1;
+}

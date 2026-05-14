@@ -1,0 +1,48 @@
+.blog-section {
+  background-image: url('../assets/ffve.jpg'); /* Replace with your image name */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.blog-container {
+  max-width: 1000px;
+  width: 100%;
+}
+
+.blog-main-title {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+
+.blog-grid {
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+}
+
+.blog-card {
+  background-color: rgba(0, 0, 0, 0.75);
+  border-left: 5px solid #05a7d0;
+  border-radius: 4px;
+  color: #ffffff;
+  padding: 25px;
+}
+
+.blog-text h2 {
+  margin-top: 0;
+  color: #05a7d0;
+}
+
+.read-more {
+  color: #05a7d0 !important;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 10px;
+}
